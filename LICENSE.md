@@ -2,7 +2,7 @@
 
 Copyright 2026 Growing Everyday.
 
-Growing Everyday licenses the original Markdown guides, CSV worksheets and examples, and fictional HTML workshop pages in this repository under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/). You may copy and adapt these materials, including for commercial use, under the [full license terms](https://creativecommons.org/licenses/by/4.0/legalcode).
+Growing Everyday licenses the original Markdown guides, CSV worksheets and examples, and example HTML workshop pages in this repository under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/). You may copy and adapt these materials, including for commercial use, under the [full license terms](https://creativecommons.org/licenses/by/4.0/legalcode).
 
 When sharing an adaptation, credit Growing Everyday, link to the source and license, and indicate what you changed. For example:
 

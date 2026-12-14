@@ -1,6 +1,6 @@
 # Growing Everyday field guides
 
-Pick a job you need to do this week. Each guide includes an editable worksheet and a fictional example you can test before using the method with your team.
+Pick a job you need to do this week. Each guide includes a working example and an editable worksheet you can test before using the method with your team.
 
 | Job | Start here | What you can check |
 | --- | --- | --- |
@@ -9,6 +9,6 @@ Pick a job you need to do this week. Each guide includes an editable worksheet a
 
 If a worksheet misses an edge case, describe the steps and expected outcome using made-up records. Keep customer data and production URLs out of public issues.
 
-[Growing Everyday](https://growingeveryday.com/)
+[More field guides and service procedures](https://growingeveryday.com/field-guide.html) · [Growing Everyday](https://growingeveryday.com/)
 
-You can share and adapt the guides, worksheets and fictional examples under CC BY 4.0. Credit Growing Everyday and describe your changes. See the [license and attribution example](LICENSE.md) for the scope, including the separate treatment of the Python helper.
+You can share and adapt the guides, worksheets and examples under CC BY 4.0. Credit Growing Everyday and describe your changes. See the [license and attribution example](LICENSE.md) for the scope, including the separate treatment of the Python helper.

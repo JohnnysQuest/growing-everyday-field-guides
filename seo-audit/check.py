@@ -1,4 +1,4 @@
-"""Inspect a fictional HTML snapshot. No network or external crawl is required."""
+"""Inspect an example HTML snapshot. No network or external crawl is required."""
 import argparse
 from collections import defaultdict
 from html.parser import HTMLParser
@@ -89,14 +89,14 @@ def main():
         press = '/workshops/letterpress/'
         assert len(seen) == 7 and excluded == {'/privacy/', '/archive/'}
         assert findings == {('indexing',book), ('missing destination',book,'/reserve/'),
-                            ('shared title','Workshop | Folio Bench',book,press)}
+                            ('shared title','Workshop | Class calendar',book,press)}
         with tempfile.TemporaryDirectory() as tmp:
             staged = Path(tmp) / 'site'
             shutil.copytree(BASE, staged)
             patch_fixture(staged, book, '<meta name="robots" content="noindex">', '')
             patch_fixture(staged, book, 'href="/reserve/"', 'href="/booking/"')
-            patch_fixture(staged, book, 'Workshop | Folio Bench', 'Beginner bookbinding | Folio Bench')
-            patch_fixture(staged, press, 'Workshop | Folio Bench', 'Letterpress for beginners | Folio Bench')
+            patch_fixture(staged, book, 'Workshop | Class calendar', 'Beginner bookbinding | Class calendar')
+            patch_fixture(staged, press, 'Workshop | Class calendar', 'Letterpress for beginners | Class calendar')
             checked, remaining, deliberate = inspect(staged)
             assert checked == seen and not remaining and deliberate == excluded
         print('PASS: all three repairs verified on a temporary copy. Both intentional exclusions retained.')
